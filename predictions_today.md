@@ -1,4 +1,4 @@
-# 🏀 Daily NBA Predictions - December 20, 2026
+# 🏀 Daily NBA Predictions - December 22, 2026
 This file is automatically updated daily via a scheduled GitHub Actions workflow.
 | Home Team | Away Team | Predicted Winner | Home Win Probability |
 | :--- | :--- | :--- | :--- |
